@@ -1,0 +1,396 @@
+{
+  "source_base_path": "C:/Users/Dell/source/repos/New folder/ase-boose-assignment-abishekhsah1/ase-boose-assignment-abishekhsah1/BOOSEapp/BOOSEapp",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.Form1",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.Form1.yml\" sourcestartlinenumber=\"1\">Main form for my BOOSE interpreter.\nHandles running BOOSE code, validation, saving/loading,\nand updating the canvas and debug window.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.IEvaluation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.IEvaluation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.IEvaluation",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyArray.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyArray.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyArray",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MyArray.yml\" sourcestartlinenumber=\"1\">Represents a two-dimensional array that can store integer or real values\nand be evaluated within a BOOSE StoredProgram environment.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyBoolean.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyBoolean.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyBoolean",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MyBoolean.yml\" sourcestartlinenumber=\"1\">Represents a boolean variable that can be evaluated and stored\ninside a BOOSE <xref href=\"BOOSE.StoredProgram\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyCanvas.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyCanvas.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyCanvas",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MyCanvas.yml\" sourcestartlinenumber=\"1\">Represents a drawing canvas that provides methods for rendering shapes, lines, and text.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyCircle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyCircle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyCircle",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MyCircle.yml\" sourcestartlinenumber=\"1\">Represents the BOOSE circle drawing command that draws a circle\non the associated canvas using a specified radius.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyCommandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyCommandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyCommandFactory",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MyCommandFactory.yml\" sourcestartlinenumber=\"1\">Factory for BOOSE commands, mapped to our custom implementations (MyIf, MyWhile, etc).\nAlso cleans input command names to avoid invisible BOM issues (e.g. &quot;\uFEFFif&quot;).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyDrawTo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyDrawTo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyDrawTo",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MyDrawTo.yml\" sourcestartlinenumber=\"1\">Represents the BOOSE DrawTo command that draws a line\nfrom the current canvas position to a specified point.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyElse.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyElse.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyElse",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MyElse.yml\" sourcestartlinenumber=\"1\">Represents the BOOSE <code>else</code> command that works together\nwith an <code>if</code> statement to provide conditional branching.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyEnd.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyEnd.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyEnd",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MyEnd.yml\" sourcestartlinenumber=\"1\">Represents the BOOSE <code>end</code> command used to terminate\nconditional and looping blocks such as <code>if</code>, <code>while</code>,\nand <code>for</code>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyFor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyFor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyFor",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyIf.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyIf.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyIf",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyInt.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyInt.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyInt",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyMoveTo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyMoveTo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyMoveTo",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyPeek.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyPeek.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyPeek",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyPenColour.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyPenColour.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyPenColour",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyPoke.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyPoke.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyPoke",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyReal.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyReal.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyReal",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MyReal.yml\" sourcestartlinenumber=\"1\">Represents an internal implementation detail and is not intended for direct use in application code.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyRect.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyRect.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyRect",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyWhile.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyWhile.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyWhile",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.MyWrite.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.MyWrite.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp.MyWrite",
+      "Summary": "<p sourcefile=\"api/BOOSEapp.MyWrite.yml\" sourcestartlinenumber=\"1\">Application-specific implementation of the <xref href=\"BOOSE.Write\" data-throw-if-not-resolved=\"false\"></xref> command.\nWhen executed, this command writes the evaluated expression text to the provided canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/BOOSEapp.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/BOOSEapp.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "BOOSEapp",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
